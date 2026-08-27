@@ -1,0 +1,41 @@
+Q = Q.concat([
+{id:"q29",ch:"glass",d:{slor:1},q:"Jeg overvåker uvirkelighetsfølelsen — måler den, venter på at den skal løfte seg.",w:"Oppmerksomhet i sløret er vedlikehold."},
+{id:"q30",ch:"glass",d:{ruminer:.4,slor:.5},q:"Jeg er redd for at dette er psykose, at jeg forsvinner, eller at jeg aldri kommer tilbake.",w:"Frykten er ikke tilstanden."},
+{id:"q31",ch:"skam",d:{skam:1},q:"Jeg kjenner meg ødelagt, farlig eller falsk som person — ikke bare at jeg har et problem.",w:"Skam som identitet."},
+{id:"q32",ch:"skam",d:{skam:.8},q:"En del av meg kjemper en annen del store deler av dagen.",w:"Indre krig."},
+{id:"q33",ch:"skam",d:{skam:1},q:"Jeg hater meg for at slike tanker i det hele tatt dukker opp.",w:"Selvhat holder motoren varm."},
+{id:"q34",ch:"skam",d:{skam:.5},inv:1,q:"Jeg kan merke at en del vil ha vishet — uten at jeg er den delen.",w:"Unblending."},
+{id:"q35",ch:"meta",d:{ruminer:1},q:"Jeg tror jeg må løse dette med tenking for å være trygg.",w:"Tro på tenking."},
+{id:"q36",ch:"meta",d:{ruminer:1},q:"Hvis jeg slutter å analysere, skjer det noe galt — eller jeg går glipp av et bevis.",w:"Troen på at stans er farlig."},
+{id:"q37",ch:"meta",d:{ruminer:.6},inv:1,q:"Jeg klarer å parkere et tema til et senere, avgrenset tidspunkt.",w:"Parkering."},
+{id:"q38",ch:"meta",d:{ruminer:.5,mental:.3},q:"Kvelden og natten blir en ny rettssak.",w:"Natt."},
+{id:"q39",ch:"verdi",d:{verdi:1},q:"Jeg vet hva som betyr noe, men lever det lite.",w:"ACT-gap."},
+{id:"q40",ch:"verdi",d:{verdi:.7,unnga:.4},q:"Jeg venter på å føle meg klar, ekte eller rolig før jeg handler.",w:"Ro-først-fellen."},
+{id:"q41",ch:"verdi",d:{verdi:.8},inv:1,q:"Jeg kan ta ett lite steg med tvilen på — uten å vinne saken først.",w:"Øvingens målestokk."},
+{id:"q42",ch:"verdi",type:"text",opt:1,q:"Én setning: hva vil du stå for, også i uker der hodet bråker?",w:"Kompass.",ph:"F.eks. være noen søsteren min kan sitte ved."},
+{id:"q43",ch:"tom",d:{tom:1},q:"Dagene mine er stort sett uten faste holdepunkt — jobb, folk, rytme.",w:"Tomme timer."},
+{id:"q44",ch:"tom",d:{unnga:.6,tom:.5},q:"Jeg trekker meg unna mennesker fordi det kjennes utrygt, falskt eller for krevende.",w:"Kontakt krymper."},
+{id:"q45",ch:"tom",d:{verdi:.4},inv:1,q:"Jeg får gjort vanlige ting — kaffe, dusj, en tur — selv når det kjennes feil.",w:"Små handlinger er øving."},
+{id:"q46",ch:"tom",d:{tom:.4},q:"Søvnen de siste ukene er urolig eller en kamp.",w:"Natt uten holdepunkt."},
+{id:"q47",ch:"tema",type:"multi",q:"Hvilke temaer banker på? Ingen scener. Bare kategorier.",w:"Kategori, ikke innhold.",o:[{v:"smitte",l:"Smitte, skitt, sykdom i ting"},{v:"skade",l:"Skade — at jeg kan gjøre noe galt"},{v:"seksuell",l:"Uønskede seksuelle tvangstanker"},{v:"relasjon",l:"Relasjon / føler jeg nok"},{v:"moral",l:"Moral, religion, dårlig menneske"},{v:"helse",l:"Helse og kropp som fare"},{v:"eksistensiell",l:"Eksistens og er noe av dette ekte"},{v:"uvirkelighet",l:"Uvirkelighet som eget tema"},{v:"ansvar",l:"Oppblåst ansvar"},{v:"hopper",l:"Det hopper mellom temaer"}]},
+{id:"q48",ch:"tema",type:"choice",q:"Når det er som verst, hva gjør du oftest?",w:"Nødvanen.",o:[{v:"ritual",l:"Rituale eller sjekking til det letter litt",d:{synlig:1}},{v:"google",l:"Søker, spør, leser",d:{berolig:1}},{v:"stivner",l:"Stivner. Blir liggende.",d:{tom:1}},{v:"snakker",l:"Snakker til noen får meg til å slå meg til ro",d:{berolig:1}},{v:"ut",l:"Går ut i noe konkret likevel",d:{verdi:.5}}]},
+{id:"q49",ch:"tema",type:"choice",q:"Skal Harbor si nei til «er jeg…?» etter et par runder?",w:"Avtale om vishet.",o:[{v:"ja",l:"Ja. Ikke bli ritualet mitt."},{v:"myk",l:"Vær varm først. Streng senere."},{v:"vet",l:"Jeg vet ikke ennå."}]},
+{id:"q50",ch:"tema",type:"text",opt:1,q:"Ett, to eller tre ord for hvordan det er å være deg nå.",w:"Været ditt.",ph:"sliten. slør. fortsatt her."},
+{id:"q51",ch:"vern",d:{burden:.3},q:"Jeg har også sterk uro uten at det er en tydelig tvangssak.",w:"Ikke alt skal presses inn i ett spor."},
+{id:"q52",ch:"vern",d:{tom:.3},q:"De siste to ukene: tyngde, tomhet eller at lite gir mening.",w:"Tyngde."},
+{id:"q53",ch:"vern",d:{hopeless:1},q:"Har du hatt tanker om at livet ikke er verdt å leve?",w:"Ved fare for liv: 113. Et menneske: 116 123."},
+{id:"q54",ch:"vern",type:"choice",q:"Hører du stemmer eller ser ting som oppleves utenfor deg — og som du tar som virkelige, ikke som et symptom du misliker?",w:"Skille slør fra ytre, trodde opplevelser.",o:[{v:"nei",l:"Nei. Det jeg kjenner er inni meg, eller et slør jeg hater."},{v:"usikker",l:"Jeg er usikker, og redd for at det er psykose."},{v:"ja",l:"Ja. Det oppleves ytre og sant."}]},
+{id:"q55",ch:"vern",type:"choice",q:"Har du, eller ønsker du, et menneske i behandling?",w:"Harbor erstatter ikke det.",o:[{v:"har",l:"Jeg har oppfølging"},{v:"onsker",l:"Jeg ønsker det, har det ikke"},{v:"nei",l:"Ikke nå"},{v:"vet",l:"Jeg vet ikke om jeg tåler det ennå"}]},
+{id:"q56",ch:"vern",type:"choice",req:1,q:"Er du villig til å øve uten å få vishet først?",w:"Kontrakten.",o:[{v:"ja",l:"Ja. Jeg øver uten å vinne saken først."},{v:"prover",l:"Jeg prøver. Jeg kommer til å be om vishet likevel."},{v:"les",l:"Ikke ennå. Jeg vil se kartet først."}]}
+]);
+const DIMS=[{id:"synlig",l:"Synlig tvang"},{id:"mental",l:"Mental rituale"},{id:"berolig",l:"Beroligelse"},{id:"inferens",l:"Kanskje-historie"},{id:"slor",l:"Derealisering"},{id:"glass",l:"Depersonalisering"},{id:"ruminer",l:"Rumineringsmotor"},{id:"unnga",l:"Unngåelse"},{id:"tom",l:"Tomme dager"},{id:"skam",l:"Skam"},{id:"verdi",l:"Verdi-gap"},{id:"burden",l:"Hvor mye det tar"}];
+const ARCH=[
+{id:"rettssak",n:"Rettssaken",k:["mental","ruminer","berolig"],line:"Hodet fører sak. Harbor møter motoren, ikke innholdet."},
+{id:"historie",n:"Kanskje-historien",k:["inferens"],line:"Forestillingen får status som data. Returen er det som er her."},
+{id:"hender",n:"De synlige hendene",k:["synlig","unnga"],line:"Ritualet synes. Nervene lærer av å la stå."},
+{id:"slor",n:"Sløret",k:["slor"],line:"Verden bak glasset. Overvåking mater sløret."},
+{id:"glass",n:"Glasset",k:["glass"],line:"Du kjennes fremmed. Det er en opplevelse, ikke bevis på at du er borte."},
+{id:"krig",n:"Skammens krig",k:["skam"],line:"En del vil ha vishet. Du er ikke saken."},
+{id:"tomhavn",n:"Tom havn",k:["tom"],line:"Uten holdepunkt fyller hodet døgnet."},
+{id:"vente",n:"Den som venter på ro",k:["verdi","unnga"],line:"Villighet er steget med støyen på."}
+];
